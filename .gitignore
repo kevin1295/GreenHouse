@@ -1,0 +1,19 @@
+# IDE
+.vscode/
+.marscode/
+.idea/
+
+# build cache
+__pycache__/
+build/
+install/
+log/
+
+# big files
+weights/
+*.zip
+*.pth
+
+# waste files
+*.waste/
+*.waste
